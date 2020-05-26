@@ -1,4 +1,3 @@
-# General
 
 Kuiperbowl uses WebSockets to connect clients to a room. Real-time updates
 are handled client-side with the server acting as a central source of truth for timing
