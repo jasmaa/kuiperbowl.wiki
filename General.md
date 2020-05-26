@@ -31,12 +31,12 @@ WebSocket payloads have the following form:
   - `reset_score`: Resets user score
   - `chat`: Posts chat message
 
-## Room states
+## Room States
   - `IDLE`: Question has ended and no new question has been loaded
   - `PLAYING`: Question is being read out
   - `CONTEST`: A player has claimed the current question
 
-## Database models
+## Database Models
   - `Room`: Room that serves quizbowl questions
   - `User`: User with name and ID tied to site
   - `Player`: Player with points tied to room
